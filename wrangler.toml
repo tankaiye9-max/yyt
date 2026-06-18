@@ -1,0 +1,12 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "yyt"
+main = "src/worker.jsx"
+compatibility_date = "2024-07-24"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "SUBLINK_KV", id = "08b81dd614e84ea9934475c275a749b6" }
+]
+
+[assets]
+directory = "./public"
